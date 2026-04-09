@@ -1,0 +1,58 @@
+body{
+margin:0;
+font-family:"Times New Roman", serif;
+background:#FFFFFF;
+color:#000000;
+}
+header{
+text-align:center;
+padding:5px;
+padding-top: 100px;
+  height: 100px; 
+  background-image: url("деловой\ шапка.jpg");
+  background-repeat: repeat; 
+}
+.button {
+  padding: 8px 16px;
+  background-color: #DCB4C2; 
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-size: 30px;
+  cursor: pointer;
+  position: absolute;
+  top: 68%;
+  transform: translateY(-50%);
+  transition: background-color 0.3s;
+}
+.left {
+  left: 250px;
+}
+.right {
+  right: 250px;
+}
+.button:hover {
+  background-color: #DCB4C2;
+}
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('для\ нее\ дел\ фон3.jpg'), url('для\ него\ дел\ фон3.jpg');
+    background-position: left center, right center;
+    background-repeat: no-repeat;
+    background-size: 50% 100%, 50% 100%;
+    opacity: 0.5;
+    z-index: -1; 
+  }
+  body::before {
+  background-position: left calc(70% + 150px), right calc(50% + 150px);
+}

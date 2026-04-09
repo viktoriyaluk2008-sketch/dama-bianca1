@@ -1,0 +1,125 @@
+body{
+margin:0;
+font-family: "Times New Roman", Times, serif;
+background:#ffffff;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: #ffffff;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #DCB4C2;
+}
+nav a{
+    margin: 0 15px;
+    text-decoration: none;
+    color:#DCB4C2;
+    font-size: 16px;
+}
+.icons span{
+    margin-left: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.hero{
+    height: 500px;
+    background:linear-gradient(rgba(255, 255, 255, 0.115),rgba(255, 255, 255, 0.434)), url(обувьБэк.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.hero h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.buttons button{
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.order{
+    background:#DCB4C2 ;
+    color: rgb(255, 255, 255);
+}
+.reserve{
+    background: #DCB4C2;
+    color: rgb(255, 255, 255);
+}
+.buttons button:hover{
+    transform: scale(1.05);
+}
+.menu{
+    padding: 60px;
+    text-align: center;
+}
+.menu h1{
+    margin-bottom: 40px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+.card{
+    
+    padding: 15px;
+    transition: 1s;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card img{
+    width: 100%;
+    border-radius: 12px;
+}
+.card h3{
+    margin: 10px 0;
+}
+.container{
+width:90%;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:40px;
+padding:40px 0;
+}
+.card{
+cursor:pointer;
+}
+.image{
+overflow:hidden;
+background:#ddd;
+}
+.image img{
+width:100%;
+display:block;
+transition:0.4s ease;
+}
+.card:hover img{
+transform:scale(1.05);
+filter:brightness(90%);
+}
+.card p{
+margin-top:15px;
+font-size:13px;
+letter-spacing:2px;
+color:#333;
+}
+.logo {
+  cursor: pointer;
+}
+
+
